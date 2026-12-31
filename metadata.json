@@ -1,0 +1,6 @@
+{
+  "name": "AegisFlow",
+  "description": "Policy-enforced multi-agent operations orchestrator with real-time execution traces, least-privilege tool guardrails, fault recovery, human-in-the-loop approvals, and a Devpost submission workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
